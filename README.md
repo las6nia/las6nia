@@ -1,93 +1,361 @@
-<div align="center">Luis Alcala
-Information Science @ University of Wisconsin–Madison
+<div align="center">
 
-IT support · Networking · Cybersecurity
+# Luis Alcala
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3200&pause=1200&color=94A3B8&center=true&vCenter=true&width=620&lines=Building+a+Windows+home+lab.;Troubleshooting+one+ping+at+a+time.;Writing+code+for+my+community."  alt="Animated introduction" />
+**Information Science @ University of Wisconsin–Madison**
+
+*Curious by default. Learning by doing.*
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3200&pause=1200&color=94A3B8&center=true&vCenter=true&width=620&lines=Exploring+IT+Infrastructure+%26+Cybersecurity.;Building+my+own+virtual+enterprise+lab.;Learning+how+everything+connects.;Breaking+things+and+figuring+out+why.;Always+something+new+to+figure+out." alt="Animated introduction" />
+
+<br>
+
 <a href="https://github.com/las6nia">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=E2E8F0" />
 </a>
 <a href="https://www.linkedin.com/in/lalcala/">
-  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=94A3B8" />
+  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=94A3B8" />
 </a>
 <a href="mailto:alcalarobler@wisc.edu">
-  <img alt="Email" src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0" />
+  <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0" />
 </a>
 
+<br><br>
 
+![Profile Views](https://komarev.com/ghpvc/?username=las6nia&color=334155&style=flat-square&label=Profile+Views)
+![Followers](https://img.shields.io/github/followers/las6nia?style=flat-square&color=334155&labelColor=161B22&logo=github)
+![Stars](https://img.shields.io/github/stars/las6nia?style=flat-square&color=334155&labelColor=161B22&logo=github)
 
+</div>
 
+---
 
-</div>A little about me
-Hey, I'm Luis! I study Information Science at UW–Madison. I like figuring out why something stopped working and explaining the fix in a way someone else can use.
+## A little about me
 
-Lately, that’s meant building a Windows home lab, getting two virtual machines talking to each other, and learning what to check when a ping fails. I’m working toward a career in IT support, networking, and eventually security operations.
-- I speak English and Spanish.
-- I build websites for churches and community groups in Wisconsin.
-- I was accepted into CodePath CYB102 · Intermediate Cybersecurity.
-- Away from the keyboard, I’m usually trying good food or hanging out with my dog.
-What I'm working on
+Hey, I'm Luis!
+
+I'm studying **Information Science at UW–Madison**, with a growing interest in IT infrastructure, networking, system administration, and cybersecurity.
+
+What started as curiosity about computers and programming has turned into a fascination with understanding how entire technology environments operate, from individual workstations to servers and enterprise networks.
+
+I enjoy learning by building things, troubleshooting problems, and occasionally breaking something just to figure out how to fix it.
+
+A few things about me:
+
+- Based in Wisconsin, pursuing my bachelor's degree in Information Science.
+- Bilingual in English and Spanish.
+- Currently building a virtual enterprise environment through my home lab.
+- Accepted into CodePath's Intermediate Cybersecurity program.
+- Preparing for my CompTIA A+ certification.
+- Enjoy building websites and technology projects for my community.
+- Outside of tech, I'm usually enjoying good food or spending time with my dog.
+
+> I don't know everything, but I enjoy figuring things out.
+
+---
+
+## My technical toolkit
+
+<div align="center">
+
+**Operating Systems & Environments**
+
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,kali,apple&theme=dark" />
+
+<br><br>
+
+**Infrastructure & Networking**
+
+![Hyper-V](https://img.shields.io/badge/Hyper--V-161B22?style=for-the-badge&logoColor=94A3B8)
+![Windows Server](https://img.shields.io/badge/Windows_Server-161B22?style=for-the-badge)
+![Virtualization](https://img.shields.io/badge/Virtualization-161B22?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-161B22?style=for-the-badge)
+![DNS](https://img.shields.io/badge/DNS-161B22?style=for-the-badge)
+![DHCP](https://img.shields.io/badge/DHCP-161B22?style=for-the-badge)
+
+<br>
+
+**Programming & Scripting**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,cs,powershell,bash&theme=dark" />
+
+<br><br>
+
+**Frameworks & Databases**
+
+<img src="https://skillicons.dev/icons?i=spring,fastapi,mysql,sqlite&theme=dark" />
+
+<br><br>
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,eclipse&theme=dark" />
+
+</div>
+
+<br>
+
+Some of these are everyday tools, while others are technologies I'm actively learning through coursework, personal projects, and hands-on experimentation.
+
+---
+
+## What I'm working on
+
 <table>
 <tr>
-<td width="50%" valign="top">Windows home lab
-I connected Windows Server 2025 and Windows 11 Pro in Hyper-V, fixed a duplicate IP address, and verified 0% packet loss in both directions.
+<td width="50%" valign="top">
 
-Up next · Active Directory and DNS
+### 🖥️ Enterprise Home Lab
+
+Building a virtual enterprise environment using Windows Server 2025 and Windows 11 Pro.
+
+- Hyper-V virtualization
+- Internal virtual networking
+- Static IPv4 configuration
+- Network connectivity testing
+- System troubleshooting
+
+**Next:** Active Directory · DNS · Group Policy
+
 </td>
-<td width="50%" valign="top">El Remanente
-A church website project that brings my web development practice into my community. My design question is simple. Can a first-time visitor find what they need on a phone?
+<td width="50%" valign="top">
 
-Focus · Navigation and mobile design
+### 🌐 Networking
+
+Developing a practical understanding of how devices communicate through physical and virtual networks.
+
+- IPv4 addressing
+- Subnetting and CIDR
+- DHCP and DNS
+- NAT and default gateways
+- Physical router configuration
+
+**Focus:** TCP/IP · Network Infrastructure
+
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">Dynamic website experiment
-I’m exploring how a React interface works with PHP and what happens between a click in the browser and a response from the server.
+<td width="50%" valign="top">
 
-Focus · React and PHP
+### 🛡️ Cybersecurity
+
+Building a foundation in defensive security and understanding how organizations protect their infrastructure.
+
+- Security fundamentals
+- Identity and access management
+- Operating system security
+- Network security concepts
+- CodePath CYB102
+
+**Focus:** Defensive Security · Security Operations
+
 </td>
-<td width="50%" valign="top">Let’s Eat
-I built a class website about food and culture. The challenge was turning ideas from course readings into a story people could explore through a website.
+<td width="50%" valign="top">
 
-Focus · Web design and storytelling
+### 💻 Software Development
+
+Continuing to strengthen my programming foundations while exploring how scripting can simplify everyday IT tasks.
+
+- Python and Java
+- Web development
+- Database fundamentals
+- Object-oriented programming
+- PowerShell fundamentals
+
+**Focus:** Automation · Problem Solving
+
 </td>
 </tr>
-</table>My toolkit
-<div align="center">Languages
-<img alt="Java, Python, JavaScript, HTML, CSS, C#" src="https://skillicons.dev/icons?i=java,python,js,html,css,cs&theme=dark" />
+</table>
 
+---
 
-Frameworks & Databases
-<img alt="Spring, FastAPI, MySQL, SQLite" src="https://skillicons.dev/icons?i=spring,fastapi,mysql,sqlite&theme=dark" />
+## Featured projects
 
+### 🖥️ Virtual Enterprise Home Lab
 
-Tools & Environments
-<img alt="Windows, Linux, Ubuntu, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=windows,linux,ubuntu,git,github,vscode&theme=dark" /></div>
-I’m studying for CompTIA A+ and using my lab to practice troubleshooting. I also keep SQL exercises and Java array examples here.
-University & Coursework
-University of Wisconsin–Madison
-Information Science · Expected graduation May 2028
+**Windows Server 2025 · Windows 11 Pro · Hyper-V · TCP/IP**
 
-Spring 2027 coursework I’m planning
-Course	Area
-LIS 351	Introduction to Digital Information
-LIS 440	Concepts of Data & Information Science
-LIS 500	Code and Power
-LIS 510	Human Factors in Information Security
-LIS 646	Information Architecture and Interaction Design for the Web
-A few things I believe
-Start with the basics. Check the connection and the address before changing five settings.
+An ongoing personal project designed to simulate a small organizational IT environment and develop practical system administration skills.
 
-Write down the fix. Future me will need it. Someone else might, too.
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/las6nia/las6nia/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" alt="Snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/las6nia/las6nia/output/github-contribution-grid-snake.svg">
-</picture>Thanks for stopping by.
-I'm always open to connecting with people in IT, security, and software development, learning from different perspectives, and collaborating on interesting projects.
+| Component | Status |
+|:---|:---|
+| Hyper-V environment | ✅ Configured |
+| Windows Server 2025 | ✅ Installed |
+| Windows 11 Pro client | ✅ Installed |
+| Internal virtual switch | ✅ Configured |
+| Static IPv4 addressing | ✅ Configured |
+| Bidirectional connectivity | ✅ Verified |
+| Physical networking integration | 🔄 In progress |
+| Active Directory Domain Services | 📋 Planned |
+| Domain controller configuration | 📋 Planned |
+| Group Policy management | 📋 Planned |
+| User and permission management | 📋 Planned |
 
-<a href="https://github.com/las6nia">
-  <img alt="Explore my repositories" src="https://img.shields.io/badge/Explore_My_Repositories-1E293B?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+I've already encountered and resolved connectivity issues involving disconnected network adapters and duplicate IP addresses, successfully establishing communication between both virtual machines with zero packet loss during testing.
+
+---
+
+### 🌐 El Remanente
+
+**Web Development · Community Technology**
+
+A community-focused website project developed for a local church, combining my interest in technology with helping organizations establish an online presence.
+
+<a href="https://github.com/las6nia/iglesia">
+  <img src="https://img.shields.io/badge/View_Repository-1E293B?style=for-the-badge&logo=github&logoColor=E2E8F0" />
 </a>
 
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3500&pause=1800&color=64748B&center=true&vCenter=true&width=480&lines=It+will+be+hard%2C+but+never+impossible.;One+project+at+a+time." alt="Personal motto" /></div>
+### 🍽️ Let's Eat
+
+**Web Development · Digital Storytelling · UW–Madison**
+
+An academic website project exploring food, cultural identity, and representation through digital storytelling.
+
+The project allowed me to combine programming, research, and creative design into an educational experience.
+
+---
+
+### ⚙️ Dynamic Website Development
+
+**PHP · React · Web Development**
+
+An experimental project exploring how frontend interfaces communicate with backend services and how dynamic websites are structured.
+
+<a href="https://github.com/las6nia/DynamicWebsiteTest">
+  <img src="https://img.shields.io/badge/View_Repository-1E293B?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+</a>
+
+---
+
+## University & Coursework
+
+**University of Wisconsin–Madison**  
+Bachelor of Science — Information Science  
+Expected Graduation — May 2028
+
+**Spring 2027 · Planned coursework**
+
+| Course | Area |
+|:---|:---|
+| LIS 351 | Introduction to Digital Information |
+| LIS 440 | Concepts of Data & Information Science |
+| LIS 510 | Human Factors in Information Security |
+| LIS 646 | Information Architecture & Interaction Design |
+| LIS 500 | Code and Power |
+
+<details>
+<summary><b>Previous coursework</b></summary>
+
+<br>
+
+| Course | Area |
+|:---|:---|
+| COMP SCI 200 | Programming I — Java |
+| COMP SCI 220 | Data Science Programming I — Python |
+| COMP SCI 239 | Demystifying Artificial Intelligence |
+| ASIAN AM 152 | Asian American Literature & Popular Culture |
+
+</details>
+
+<br>
+
+**Madison Area Technical College**
+
+Associate of Science — Math, Science & Technology Transfer  
+Graduated May 2024
+
+---
+
+## Certifications & Professional Development
+
+I'm currently working toward industry certifications while developing practical experience through independent projects and structured training.
+
+| Certification / Program | Status |
+|:---|:---|
+| CompTIA A+ | 📖 Studying |
+| CodePath CYB102 — Intermediate Cybersecurity | ✅ Accepted |
+| CompTIA Network+ | 📋 Planned |
+| CompTIA Security+ | 📋 Planned |
+| Cisco CCNA | 📋 Long-term goal |
+
+---
+
+## Beyond the classroom
+
+I'm always looking for opportunities to learn from others, collaborate on projects, and explore technology outside of traditional coursework.
+
+- **ColorStack** — Professional development and community.
+- **Cybersecurity Club** — Exploring information security and industry practices.
+- **MadHacks** — Collaborative problem-solving and hackathon experience.
+- **HackGB** — Team-based software development and experimentation.
+- **CodeForGood Initiative** — Exploring ways to support community organizations through technology.
+
+---
+
+## Where I'm headed
+
+My long-term goal is to work in cybersecurity, particularly defensive security and security operations.
+
+I'm taking the time to develop a strong foundation in IT support, networking, and system administration while continuing to improve my programming and troubleshooting abilities.
+
+<div align="center">
+
+![IT Support](https://img.shields.io/badge/01_IT_Support-1E293B?style=for-the-badge)
+![Networking](https://img.shields.io/badge/02_Networking-334155?style=for-the-badge)
+![Systems](https://img.shields.io/badge/03_System_Administration-475569?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/04_Cybersecurity-64748B?style=for-the-badge)
+
+</div>
+
+---
+
+## Contribution activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/las6nia/las6nia/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/las6nia/las6nia/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/las6nia/las6nia/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+</div>
+
+---
+
+## A few things I believe
+
+**Stay curious.** There's always something new to understand.
+
+**Build to learn.** Reading about technology is useful. Actually working with it makes things stick.
+
+**Break things responsibly.** A home lab is a great place to make mistakes and learn from them.
+
+**Document the process.** Today's troubleshooting notes might save someone hours tomorrow.
+
+**Keep improving.** Being a beginner at something is temporary if you keep practicing.
+
+---
+
+<div align="center">
+
+### Thanks for stopping by.
+
+I'm always open to connecting with other students, developers, IT professionals, and cybersecurity enthusiasts.
+
+<br>
+
+<a href="https://github.com/las6nia?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_My_Repositories-1E293B?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+</a>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1800&color=64748B&center=true&vCenter=true&width=550&lines=It+will+be+hard%2C+but+never+impossible.;One+project+at+a+time.;One+problem+at+a+time.;Always+learning." alt="Personal motto" />
+
+</div>
