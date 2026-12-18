@@ -1,193 +1,93 @@
+<div align="center">Luis Alcala
+Information Science @ University of Wisconsin–Madison
 
-<div align="center">
+IT support · Networking · Cybersecurity
 
-# Luis Alcala
-
-**Information Science @ University of Wisconsin–Madison**
-
-*Developer in progress. Curious by default.*
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3200&pause=1200&color=94A3B8&center=true&vCenter=true&width=620&lines=Turning+curiosity+into+code.;Building+things%2C+breaking+things%2C+learning.;Interested+in+software+%26+systems.;Always+something+new+to+figure+out." alt="Animated introduction" />
-
-<br>
-
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3200&pause=1200&color=94A3B8&center=true&vCenter=true&width=620&lines=Building+a+Windows+home+lab.;Troubleshooting+one+ping+at+a+time.;Writing+code+for+my+community."  alt="Animated introduction" />
 <a href="https://github.com/las6nia">
-  <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=E2E8F0" />
 </a>
 <a href="https://www.linkedin.com/in/lalcala/">
-  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=94A3B8" />
+  <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=94A3B8" />
 </a>
 <a href="mailto:alcalarobler@wisc.edu">
-  <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0" />
+  <img alt="Email" src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0" />
 </a>
 
-<br><br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=las6nia&color=334155&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/las6nia?style=flat-square&color=334155&labelColor=161B22&logo=github)
-![Stars](https://img.shields.io/github/stars/las6nia?style=flat-square&color=334155&labelColor=161B22&logo=github)
 
-</div>
 
----
 
-## A little about me
+</div>A little about me
+Hey, I'm Luis! I study Information Science at UW–Madison. I like figuring out why something stopped working and explaining the fix in a way someone else can use.
 
-Hey, I'm Luis!
-
-I'm studying **Computer Science at UW–Madison**, exploring the space between software development, IT, and cybersecurity.
-
-What started as curiosity about computers has turned into a growing interest in understanding how everything connects — from the code behind a website to the operating systems and networks running underneath it.
-
-I enjoy learning by building, troubleshooting, and occasionally breaking something just to figure out how to fix it.
-
-A few things about me:
-
-- Based in Wisconsin, studying Computer Science.
-- Bilingual in English and Spanish.
-- Interested in both software engineering and hands-on IT.
-- Enjoy working on websites and technology projects for my community.
-- Currently exploring Linux, networking, databases, and backend development.
-- Outside of tech, I'm usually enjoying good food or spending time with my dog.
-
-> I don't know everything, but I enjoy figuring things out.
-
----
-
-## My development toolkit
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css,cs&theme=dark" />
-
-<br><br>
-
-**Frameworks & Databases**
-
-<img src="https://skillicons.dev/icons?i=spring,fastapi,mysql,sqlite&theme=dark" />
-
-<br><br>
-
-**Tools & Environments**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,eclipse,linux,ubuntu&theme=dark" />
-
-</div>
-
-<br>
-
-Some of these are everyday tools; others are technologies I'm actively learning. My goal is to become comfortable working across the stack, from building software to understanding the infrastructure supporting it.
---
-## What I'm working on
-
+Lately, that’s meant building a Windows home lab, getting two virtual machines talking to each other, and learning what to check when a ping fails. I’m working toward a career in IT support, networking, and eventually security operations.
+- I speak English and Spanish.
+- I build websites for churches and community groups in Wisconsin.
+- I was accepted into CodePath CYB102 · Intermediate Cybersecurity.
+- Away from the keyboard, I’m usually trying good food or hanging out with my dog.
+What I'm working on
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top">Windows home lab
+I connected Windows Server 2025 and Windows 11 Pro in Hyper-V, fixed a duplicate IP address, and verified 0% packet loss in both directions.
 
-### Software Development
-
-Strengthening my foundations in Java and Python, exploring object-oriented programming, and working toward more complete applications.
-
-**Focus:** Java · Python · APIs
-
+Up next · Active Directory and DNS
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top">El Remanente
+A church website project that brings my web development practice into my community. My design question is simple. Can a first-time visitor find what they need on a phone?
 
-### Web & Backend
-
-Building websites and learning how databases, servers, and application logic work together.
-
-**Focus:** JavaScript · SQL · .NET
-
+Focus · Navigation and mobile design
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top">Dynamic website experiment
+I’m exploring how a React interface works with PHP and what happens between a click in the browser and a response from the server.
 
-### Linux & Networking
-
-Experimenting with operating systems, virtual machines, and home-lab networking to better understand infrastructure.
-
-**Focus:** Ubuntu · Kali Linux · TCP/IP
-
+Focus · React and PHP
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top">Let’s Eat
+I built a class website about food and culture. The challenge was turning ideas from course readings into a story people could explore through a website.
 
-### Security Fundamentals
-
-Developing a stronger understanding of system security, troubleshooting, and the tools used by IT and security professionals.
-
-**Focus:** Networking · System Administration
-
+Focus · Web design and storytelling
 </td>
 </tr>
-</table>
+</table>My toolkit
+<div align="center">Languages
+<img alt="Java, Python, JavaScript, HTML, CSS, C#" src="https://skillicons.dev/icons?i=java,python,js,html,css,cs&theme=dark" />
 
----
 
-## University & Coursework
+Frameworks & Databases
+<img alt="Spring, FastAPI, MySQL, SQLite" src="https://skillicons.dev/icons?i=spring,fastapi,mysql,sqlite&theme=dark" />
 
-**University of Wisconsin–Madison**  
-Bachelor of Science — Computer Science
 
-**Current semester: Fall 2026**
+Tools & Environments
+<img alt="Windows, Linux, Ubuntu, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=windows,linux,ubuntu,git,github,vscode&theme=dark" /></div>
+I’m studying for CompTIA A+ and using my lab to practice troubleshooting. I also keep SQL exercises and Java array examples here.
+University & Coursework
+University of Wisconsin–Madison
+Information Science · Expected graduation May 2028
 
-| Course | Area |
-|:---|:---|
-| COMP SCI 200 | Programming I — Java |
-| COMP SCI 220 | Data Science Programming I — Python |
-| COMP SCI 239 | Introduction to Computation |
-| ASIAN AM 152 | Asian American Studies |
+Spring 2027 coursework I’m planning
+Course	Area
+LIS 351	Introduction to Digital Information
+LIS 440	Concepts of Data & Information Science
+LIS 500	Code and Power
+LIS 510	Human Factors in Information Security
+LIS 646	Information Architecture and Interaction Design for the Web
+A few things I believe
+Start with the basics. Check the connection and the address before changing five settings.
 
-I'm particularly interested in connecting what I learn in class with practical projects outside the classroom.
-
----
-
-## More than just writing code
-
-I think one of the most interesting parts of technology is discovering what happens behind the scenes.
-
-I enjoy exploring different areas rather than limiting myself to one programming language or framework.
-
-That includes:
-
-- **Software:** Building applications and improving my problem-solving skills.
-- **Infrastructure:** Learning how operating systems, servers, and networks work.
-- **Community:** Helping organizations and churches with websites and technology.
-- **Experimentation:** Trying unfamiliar tools, setting up virtual machines, and learning from mistakes.
-
-My long-term goal is to keep developing the skills to create useful software while understanding the systems that make it possible.
-
----
-
-## A few things I believe
-
-**Stay curious.** There's always something new to understand.
-
-**Build to learn.** Reading about technology is useful. Actually working with it makes things stick.
-
-**Keep improving.** Being a beginner at something is temporary if you keep practicing.
-
----
-
-<div align="center">
-
-### Thanks for stopping by.
-
-I'm always open to connecting with other developers, learning from different perspectives, and collaborating on interesting projects.
-
-<br>
+Write down the fix. Future me will need it. Someone else might, too.
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/las6nia/las6nia/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="Snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/las6nia/las6nia/output/github-contribution-grid-snake.svg">
+</picture>Thanks for stopping by.
+I'm always open to connecting with people in IT, security, and software development, learning from different perspectives, and collaborating on interesting projects.
 
 <a href="https://github.com/las6nia">
-  <img src="https://img.shields.io/badge/Explore_My_Repositories-1E293B?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+  <img alt="Explore my repositories" src="https://img.shields.io/badge/Explore_My_Repositories-1E293B?style=for-the-badge&logo=github&logoColor=E2E8F0" />
 </a>
 
-<br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3500&pause=1800&color=64748B&center=true&vCenter=true&width=480&lines=It+will+be+hard%2C+but+never+impossible.;One+project+at+a+time." alt="Personal motto" />
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3500&pause=1800&color=64748B&center=true&vCenter=true&width=480&lines=It+will+be+hard%2C+but+never+impossible.;One+project+at+a+time." alt="Personal motto" /></div>
