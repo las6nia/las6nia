@@ -3,7 +3,7 @@
 
 # Luis Alcala
 
-**Computer Science @ University of Wisconsin–Madison**
+**Information Science @ University of Wisconsin–Madison**
 
 *Developer in progress. Curious by default.*
 
