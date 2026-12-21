@@ -4,29 +4,34 @@
 
 **Information Science @ University of Wisconsin–Madison**
 
+**Incoming Digital Workplace Intern @ FTI · Summer 2027**
+
 *Curious by default. Learning by doing.*
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3200&pause=1200&color=94A3B8&center=true&vCenter=true&width=620&lines=Exploring+IT+Infrastructure+%26+Cybersecurity.;Building+my+own+virtual+enterprise+lab.;Learning+how+everything+connects.;Breaking+things+and+figuring+out+why.;Always+something+new+to+figure+out." alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=3200&pause=1200&color=FB923C&center=true&vCenter=true&width=620&lines=Exploring+IT+Infrastructure+%26+Cybersecurity.;Building+my+own+virtual+enterprise+lab.;Learning+how+everything+connects.;Breaking+things+and+figuring+out+why.;Always+something+new+to+figure+out." alt="Animated introduction" />
 
 <br>
 
+<a href="https://luiscandev.com">
+  <img src="https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge&logo=firefox&logoColor=0D0D0D" alt="Portfolio" />
+</a>
 <a href="https://github.com/las6nia">
-  <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+  <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=F97316" />
 </a>
 <a href="https://www.linkedin.com/in/lalcala/">
-  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=94A3B8" />
+  <img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=FB923C" />
 </a>
 <a href="mailto:alcalarobler@wisc.edu">
-  <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0" />
+  <img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=F97316" />
 </a>
 
 <br><br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=las6nia&color=334155&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/las6nia?style=flat-square&color=334155&labelColor=161B22&logo=github)
-![Stars](https://img.shields.io/github/stars/las6nia?style=flat-square&color=334155&labelColor=161B22&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=las6nia&color=EA580C&style=flat-square&label=Profile+Views)
+![Followers](https://img.shields.io/github/followers/las6nia?style=flat-square&color=EA580C&labelColor=0D0D0D&logo=github)
+![Stars](https://img.shields.io/github/stars/las6nia?style=flat-square&color=EA580C&labelColor=0D0D0D&logo=github)
 
 </div>
 
@@ -47,6 +52,7 @@ A few things about me:
 - Based in Wisconsin, pursuing my bachelor's degree in Information Science.
 - Bilingual in English and Spanish.
 - Currently building a virtual enterprise environment through my home lab.
+- Incoming Digital Workplace Intern at FTI for Summer 2027.
 - Accepted into CodePath's Intermediate Cybersecurity program.
 - Preparing for my CompTIA A+ certification.
 - Enjoy building websites and technology projects for my community.
@@ -68,12 +74,12 @@ A few things about me:
 
 **Infrastructure & Networking**
 
-![Hyper-V](https://img.shields.io/badge/Hyper--V-161B22?style=for-the-badge&logoColor=94A3B8)
-![Windows Server](https://img.shields.io/badge/Windows_Server-161B22?style=for-the-badge)
-![Virtualization](https://img.shields.io/badge/Virtualization-161B22?style=for-the-badge)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-161B22?style=for-the-badge)
-![DNS](https://img.shields.io/badge/DNS-161B22?style=for-the-badge)
-![DHCP](https://img.shields.io/badge/DHCP-161B22?style=for-the-badge)
+![Hyper-V](https://img.shields.io/badge/Hyper--V-0D0D0D?style=for-the-badge&logoColor=FB923C)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0D0D0D?style=for-the-badge)
+![Virtualization](https://img.shields.io/badge/Virtualization-0D0D0D?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0D0D0D?style=for-the-badge)
+![DNS](https://img.shields.io/badge/DNS-0D0D0D?style=for-the-badge)
+![DHCP](https://img.shields.io/badge/DHCP-0D0D0D?style=for-the-badge)
 
 <br>
 
@@ -205,7 +211,7 @@ I've already encountered and resolved connectivity issues involving disconnected
 A community-focused website project developed for a local church, combining my interest in technology with helping organizations establish an online presence.
 
 <a href="https://github.com/las6nia/iglesia">
-  <img src="https://img.shields.io/badge/View_Repository-1E293B?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+  <img src="https://img.shields.io/badge/View_Repository-171717?style=for-the-badge&logo=github&logoColor=F97316" />
 </a>
 
 ---
@@ -218,6 +224,10 @@ An academic website project exploring food, cultural identity, and representatio
 
 The project allowed me to combine programming, research, and creative design into an educational experience.
 
+<a href="https://lets-eat.luiscandev.com">
+  <img src="https://img.shields.io/badge/Live_Project-F97316?style=for-the-badge&logo=amazonwebservices&logoColor=0D0D0D" alt="Live project" />
+</a>
+
 ---
 
 ### ⚙️ Dynamic Website Development
@@ -227,7 +237,7 @@ The project allowed me to combine programming, research, and creative design int
 An experimental project exploring how frontend interfaces communicate with backend services and how dynamic websites are structured.
 
 <a href="https://github.com/las6nia/DynamicWebsiteTest">
-  <img src="https://img.shields.io/badge/View_Repository-1E293B?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+  <img src="https://img.shields.io/badge/View_Repository-171717?style=for-the-badge&logo=github&logoColor=F97316" />
 </a>
 
 ---
@@ -305,10 +315,10 @@ I'm taking the time to develop a strong foundation in IT support, networking, an
 
 <div align="center">
 
-![IT Support](https://img.shields.io/badge/01_IT_Support-1E293B?style=for-the-badge)
-![Networking](https://img.shields.io/badge/02_Networking-334155?style=for-the-badge)
-![Systems](https://img.shields.io/badge/03_System_Administration-475569?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/04_Cybersecurity-64748B?style=for-the-badge)
+![IT Support](https://img.shields.io/badge/01_IT_Support-171717?style=for-the-badge)
+![Networking](https://img.shields.io/badge/02_Networking-EA580C?style=for-the-badge)
+![Systems](https://img.shields.io/badge/03_System_Administration-C2410C?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/04_Cybersecurity-F97316?style=for-the-badge)
 
 </div>
 
@@ -351,11 +361,11 @@ I'm always open to connecting with other students, developers, IT professionals,
 <br>
 
 <a href="https://github.com/las6nia?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_My_Repositories-1E293B?style=for-the-badge&logo=github&logoColor=E2E8F0" />
+  <img src="https://img.shields.io/badge/Explore_My_Repositories-171717?style=for-the-badge&logo=github&logoColor=F97316" />
 </a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1800&color=64748B&center=true&vCenter=true&width=550&lines=It+will+be+hard%2C+but+never+impossible.;One+project+at+a+time.;One+problem+at+a+time.;Always+learning." alt="Personal motto" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1800&color=F97316&center=true&vCenter=true&width=550&lines=It+will+be+hard%2C+but+never+impossible.;One+project+at+a+time.;One+problem+at+a+time.;Always+learning." alt="Personal motto" />
 
 </div>
